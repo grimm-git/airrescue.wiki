@@ -24,8 +24,8 @@ Each rescued human is rewarded with 100 credits but for each killed human you ha
 to protect the people. Here are some scenes from the game:
 
 ![AirRescue Gameplay 1](https://github.com/user-attachments/assets/3bda245e-9b2a-4101-bd6e-a7996b251196)
-![AirRescue Gameplay 2](https://github.com/user-attachments/assets/a87099c5-203e-45ae-97e2-fcf731b61999)
 ![AirRescue Gameplay 3](https://github.com/user-attachments/assets/6fe2959e-cb7d-4895-a4a0-eced08ede431)
+![AirRescue Gameplay 2](https://github.com/user-attachments/assets/a87099c5-203e-45ae-97e2-fcf731b61999)
 ![AirRescue Gameplay 4](https://github.com/user-attachments/assets/f81baba9-36ab-48ce-9a24-344c86ad7930)
 ![AirRescue Gameplay 5](https://github.com/user-attachments/assets/767485a6-681e-49e2-b936-c495cd12d1db)
 ![AirRescue Gameplay 6](https://github.com/user-attachments/assets/e4b4b13b-69d6-4d97-b0f5-71853e8b20f9)
