@@ -11,6 +11,11 @@ It has been redeveloped from scratch including graphics, sound effects and game 
 ## License
 The program is published under the GPL V3 (https://www.gnu.org/licenses/gpl-3.0.txt), except most of the sound effects. They are copyright by Dominik Braun who published them under the Creative Commons Lizenz CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.de)
 
+## In-Game Videos
+I recorded some videos so all people can see the game in action, if you may own an CMM2 or not. Have fun.
+* [Air Rescue 2024 - Level #1](https://youtu.be/kzvrjhwSnk0)
+* [Air Rescue 2024 - Level #6](https://youtu.be/_Qg_qEe3doU)
+
 ## Gameplay
 The goal of the game is to rescue people from an hostile environment. The enemy will try everything to stop you. But be careful in combat
 not to kill your people with friendly fire.
